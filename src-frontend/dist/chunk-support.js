@@ -581,6 +581,15 @@
           transform:none;
           filter:brightness(1.05);
         }
+        /* Deposit answer: the ticket button rides in the same carousel as the method
+           cards. Give it a card-wide slot — a width:100% flex item would be squeezed
+           into a sliver by the fixed-width cards beside it. */
+        .site-support-chat__cards:not(.is-ticket-prompt) > .site-support-chat__ticket-btn{
+          flex:0 0 clamp(132px,28vw,174px);
+          width:clamp(132px,28vw,174px);
+          min-height:44px;
+          scroll-snap-align:start;
+        }
         .site-support-chat__contact-links{
           width:100%;
           max-width:100%;
