@@ -91,7 +91,7 @@
   <noscript><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" crossorigin="anonymous"></noscript>
-  <link rel="stylesheet" href="src-frontend/dist/site-bundle.css?v=51daa1fb75">
+  <link rel="stylesheet" href="src-frontend/dist/site-bundle.css?v=0c56aa9035">
 
   <!-- End unified startup assets -->
   
@@ -232,9 +232,7 @@
   <div class="home-sections">
     <!-- البحث -->
     <div class="catalog-context-bar" id="catalogContextBar" hidden>
-      <button type="button" class="catalog-context-back" id="catalogContextBack" aria-label="&#1585;&#1580;&#1608;&#1593;">
-        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-      </button>
+      <button type="button" class="catalog-context-back store-back" id="catalogContextBack" aria-label="&#1585;&#1580;&#1608;&#1593;"></button>
       <div class="catalog-context-title" id="catalogContextTitle"></div>
       <span class="catalog-context-spacer" aria-hidden="true"></span>
     </div>
@@ -260,7 +258,7 @@
             <button type="button" class="wallet-modern-icon" id="walletSearchToggle" aria-label="بحث"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
           </div>
           <h2>حركاتي</h2>
-          <button type="button" class="wallet-modern-back" aria-label="رجوع"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          <button type="button" class="wallet-modern-back store-back" aria-label="رجوع"></button>
         </div>
         <div class="toolbar wallet-modern-hidden-toolbar" id="walletToolbar">
           <button class="chip active" data-filter="all">الكل</button>
@@ -286,7 +284,7 @@
             <button type="button" class="wallet-modern-icon" id="walletSearchToggle" aria-label="بحث"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
           </div>
           <h2 data-i18n="payments.title">دفعاتي</h2>
-          <button type="button" class="wallet-modern-back" aria-label="رجوع"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          <button type="button" class="wallet-modern-back store-back" aria-label="رجوع"></button>
         </div>
         <div class="toolbar wallet-modern-hidden-toolbar" id="paymentsToolbar">
           <button class="chip" data-filter="all" data-i18n="payments.filter.all">الكل</button>
@@ -311,7 +309,7 @@
             <button type="button" class="orders-modern-icon" id="ordersSearchOpen" aria-label="بحث"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
           </div>
           <h2>طلباتي</h2>
-          <button type="button" class="orders-modern-back" id="ordersModernBack" aria-label="رجوع"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          <button type="button" class="orders-modern-back store-back" id="ordersModernBack" aria-label="رجوع"></button>
         </div>
         <div class="toolbar orders-modern-hidden-control" id="ordersToolbar">
           <button class="chip" data-filter="all">الكل</button>
@@ -548,9 +546,7 @@
             <div id="catalogExtraFields" class="player-extra-fields" translate="no"></div>
           </div>
           <div id="catalogCurrentSection" class="catalog-current-sectionbar" hidden>
-            <button id="catalogSectionBack" class="catalog-current-section-back" type="button" aria-label="&#1585;&#1580;&#1608;&#1593;">
-              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-            </button>
+            <button id="catalogSectionBack" class="catalog-current-section-back store-back" type="button" aria-label="&#1585;&#1580;&#1608;&#1593;"></button>
             <strong id="catalogCurrentSectionTitle" class="catalog-current-section-title"></strong>
           </div>
           <div class="search-container">
@@ -614,7 +610,7 @@
             </div>
           </div>
           <div class="pm-actions">
-            <button id="pm-cancel" class="btn btn-outline" type="button">&#1585;&#1580;&#1608;&#1593;</button>
+            <div class="pm-back-slot"><button id="pm-cancel" class="store-back" type="button" aria-label="رجوع"></button></div>
             <button id="pm-buy" class="btn btn-primary" type="button">&#1588;&#1585;&#1575;&#1569;</button>
           </div>
         </div>
@@ -838,8 +834,8 @@
   </script>
   <!-- /store-identity:jsonld -->
   <script src="src-frontend/dist/site_settings.js?v=aa3cd1f944"></script>
-  <script data-legacy-catalog src="src-frontend/dist/page-catalog-runtime.js?v=999e5debe5"></script>
-  <script src="src-frontend/dist/site-bundle.js?v=9e2eafb0bd"></script>
+  <script data-legacy-catalog src="src-frontend/dist/page-catalog-runtime.js?v=10c86c0f76"></script>
+  <script src="src-frontend/dist/site-bundle.js?v=689be90dca"></script>
   <!-- End runtime scripts -->
 <template id="reviews-inline-template">
 <div class="reviews-page">

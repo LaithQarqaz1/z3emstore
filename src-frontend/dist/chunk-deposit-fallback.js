@@ -2149,13 +2149,8 @@ const bindInitialDeposit = (function(){
       try {
         const closeArrow = modal.querySelector ? modal.querySelector('.modal-x') : null;
         if (closeArrow) {
-          const icon = closeArrow.querySelector ? closeArrow.querySelector('i') : null;
-          if (icon && icon.classList) {
-            icon.classList.remove('fa-xmark');
-            icon.classList.add('fa-arrow-left');
-          } else {
-            closeArrow.innerHTML = '<i class="fa-solid fa-arrow-left" aria-hidden="true"></i>';
-          }
+          closeArrow.classList.add('store-back');
+          closeArrow.replaceChildren();
           closeArrow.setAttribute('aria-label', 'رجوع للطرق');
           closeArrow.setAttribute('title', 'رجوع للطرق');
         }
@@ -4483,8 +4478,8 @@ const bindInitialDeposit = (function(){
       '#depositInlineApp #methodModal .inline-method-media{display:flex;justify-content:center;align-items:center;margin:0;padding:0;}',
       '#depositInlineApp #methodModal .inline-method-media[hidden]{display:none !important;}',
       '#depositInlineApp #methodModal .inline-method-media img{display:block;width:min(100%,220px);max-height:132px;object-fit:contain;border-radius:22px;padding:14px;border:1px solid rgba(var(--site-accent-rgb, 148, 163, 184), .24);background:var(--bg-app);box-shadow:0 18px 34px rgba(2,6,23,.24);}',
-      '#depositInlineApp #methodModal .modal-x{position:absolute;top:14px;left:14px;width:44px;height:44px;border-radius:18px;border:1px solid rgba(var(--site-accent-rgb, 148, 163, 184), .35);background:var(--bg-app);color:var(--text);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:none;}',
-      '#depositInlineApp #methodModal .modal-x:hover{background:linear-gradient(180deg,rgba(var(--site-accent-rgb, 148, 163, 184), .08),rgba(var(--site-accent-rgb, 148, 163, 184), .03)),var(--bg-app);border-color:rgba(var(--site-accent-rgb, 148, 163, 184), .45);}',
+      '#depositInlineApp #methodModal .modal-x:not(.store-back){position:absolute;top:14px;left:14px;width:44px;height:44px;border-radius:18px;border:1px solid rgba(var(--site-accent-rgb, 148, 163, 184), .35);background:var(--bg-app);color:var(--text);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:none;}',
+      '#depositInlineApp #methodModal .modal-x:not(.store-back):hover{background:linear-gradient(180deg,rgba(var(--site-accent-rgb, 148, 163, 184), .08),rgba(var(--site-accent-rgb, 148, 163, 184), .03)),var(--bg-app);border-color:rgba(var(--site-accent-rgb, 148, 163, 184), .45);}',
       '#depositInlineApp #methodModal .rate-line{display:grid;gap:8px;padding:12px 14px;border-radius:18px;border:1px solid rgba(var(--site-accent-rgb, 148, 163, 184), .24);background:var(--bg-app);font-size:.88rem;color:var(--text);}',
       '#depositInlineApp #methodModal .rate-line .mini{font-weight:800;color:var(--text);}',
       '#depositInlineApp #methodModal .rate-line .chip{display:inline-flex;align-items:center;justify-content:center;min-height:38px;border-radius:14px;border:1px solid rgba(var(--site-accent-rgb, 148, 163, 184), .28);background:var(--bg-app);color:var(--text);font-weight:800;}',
@@ -4563,11 +4558,11 @@ const bindInitialDeposit = (function(){
       '#depositInlineApp #methodModal .is-inline-invalid, #depositInlineApp #methodModal .inline-extra-control.is-invalid, #depositInlineApp #methodModal .dynamic-extra-control.is-invalid{border-color:#ef4444 !important;box-shadow:0 0 0 2px rgba(239,68,68,.22) !important;}',
       '#depositInlineApp #methodModal .is-inline-shake{animation:inlineInvalidShake .34s ease both;}',
       '@keyframes inlineInvalidShake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}',
-      '@media (max-width:640px){#depositInlineApp #methodModal{padding:8px;}#depositInlineApp #methodModal .modal-content{width:min(100vw - 16px,560px);padding:18px 18px 18px;border-radius:24px;gap:8px;}#depositInlineApp #methodModal .modal-title{font-size:1.55rem;margin-bottom:0;}#depositInlineApp #methodModal .calc{grid-template-columns:1fr;gap:8px;margin-bottom:0;}#depositInlineApp #methodModal .calc input{font-size:1.35rem;}#depositInlineApp #methodModal .info-list,#depositInlineApp #methodModal #methodInfo{gap:7px;margin-top:0;}#depositInlineApp #methodModal .actions{gap:8px;margin-top:0;}#depositInlineApp #methodModal .btn{height:48px;min-height:48px;}#depositInlineApp #methodModal .hint{margin-top:0;padding-top:2px;line-height:1.55;}#depositInlineApp #methodModal .modal-x{top:12px;left:12px;width:40px;height:40px;}}',
+      '@media (max-width:640px){#depositInlineApp #methodModal{padding:8px;}#depositInlineApp #methodModal .modal-content{width:min(100vw - 16px,560px);padding:18px 18px 18px;border-radius:24px;gap:8px;}#depositInlineApp #methodModal .modal-title{font-size:1.55rem;margin-bottom:0;}#depositInlineApp #methodModal .calc{grid-template-columns:1fr;gap:8px;margin-bottom:0;}#depositInlineApp #methodModal .calc input{font-size:1.35rem;}#depositInlineApp #methodModal .info-list,#depositInlineApp #methodModal #methodInfo{gap:7px;margin-top:0;}#depositInlineApp #methodModal .actions{gap:8px;margin-top:0;}#depositInlineApp #methodModal .btn{height:48px;min-height:48px;}#depositInlineApp #methodModal .hint{margin-top:0;padding-top:2px;line-height:1.55;}#depositInlineApp #methodModal .modal-x:not(.store-back){top:12px;left:12px;width:40px;height:40px;}}',
       'html[data-theme="light"] #depositInlineApp #methodModal .modal-content{background:var(--bg-app);border-color:rgba(var(--site-accent-rgb, 148, 163, 184), .18);box-shadow:0 24px 54px rgba(15,23,42,.18);}',
       'html[data-theme="light"] #depositInlineApp #methodModal .modal-title{color:var(--text);}',
       'html[data-theme="light"] #depositInlineApp #methodModal .inline-method-media img{background:#ffffff;border-color:#dbe3f3;box-shadow:0 12px 26px rgba(15,23,42,.08);}',
-      'html[data-theme="light"] #depositInlineApp #methodModal .modal-x{background:#f8fbff;color:#334155;border-color:#dbe3f3;}',
+      'html[data-theme="light"] #depositInlineApp #methodModal .modal-x:not(.store-back){background:#f8fbff;color:#334155;border-color:#dbe3f3;}',
       'html[data-theme="light"] #depositInlineApp #methodModal .rate-line{background:#f8fbff;border-color:#dbe3f3;color:#475569;}',
       'html[data-theme="light"] #depositInlineApp #methodModal .rate-line .mini{color:#334155;}',
       'html[data-theme="light"] #depositInlineApp #methodModal .rate-line .chip{background:#ffffff;border-color:#dbe3f3;color:#0f172a;}',
